@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MY PORTFOLIO</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<header class="navbar" id="navbar">
+<a href="#hero" class="nav-brand">
+<span class="bracket">🤗</span>KAVIN'S PORTFOLIO<span class="bracket">🤗</span>
+</a>
+
+<nav class="nav-menu" id="navMenu">
+<a href="#about" class="nav-link">About</a>
+<a href="#skills" class="nav-link">Skills</a>
+<a href="#projects" class="nav-link">Projects</a>
+<a href="#contact" class="nav-link">Contact</a>
+</nav>
+
+<button class="burger" id="burger">
+<span></span><span></span><span></span>
+</button>
+</header>
+
+<main>
+
+<section id="hero" class="section hero-section">
+
+<div class="hero-left">
+
+<p class="hero-eyebrow">
+<span class="eyebrow-dot"></span> Available for Internship
+</p>
+
+<h1 class="hero-heading">
+<span class="greeting">Hello, I'm</span>
+<span class="hero-name">KAVINKUMAR M</span>
+</h1>
+
+<p class="hero-typed">
+<span class="typed-sym">› </span>
+<span id="typedText">Backend Development Enthusiast</span>
+<span class="cursor-blink">▋</span>
+</p>
+
+<p class="hero-tagline">
+Backend Development Enthusiast passionate about building scalable applications
+</p>
+
+<div class="hero-btns">
+<a href="#projects" class="btn btn-primary">
+<i class="fa-solid fa-rocket"></i> View Projects
+</a>
+
+<a href="#contact" class="btn btn-outline">
+<i class="fa-solid fa-paper-plane"></i> Contact Me
+</a>
+</div>
+
+<div class="hero-stats">
+
+<div class="stat">
+<span class="stat-n">2+</span>
+<span class="stat-l">Major Projects</span>
+</div>
+
+<div class="stat-divider"></div>
+
+<div class="stat">
+<span class="stat-n">6+</span>
+<span class="stat-l">Technologies</span>
+</div>
+
+<div class="stat-divider"></div>
+
+<div class="stat">
+<span class="stat-n">∞</span>
+<span class="stat-l">Learning Mindset</span>
+</div>
+
+</div>
+</div>
+
+<div class="hero-right">
+
+<div class="code-card glass">
+
+<div class="code-titlebar">
+<span class="dot dot-r"></span>
+<span class="dot dot-y"></span>
+<span class="dot dot-g"></span>
+<span class="code-filename">developer.py</span>
+</div>
+
+<pre class="code-pre"><code>
+class Developer:
+    name = "KAVINKUMAR M"
+    languages = ["Python","C","Java"]
+    frameworks = ["Spring Boot","Django"]
+    passion = "Software Development"
+
+    def build(self):
+        return "Creating innovative solutions to real-world problems 🚀"
+</code></pre>
+
+</div>
+</div>
+</section>
+
+
+<section id="about" class="section">
+
+<div class="section-header">
+<span class="sec-tag">// 01</span>
+<h2 class="sec-title">About Me</h2>
+</div>
+
+<div class="about-grid">
+
+<div class="avatar-wrap">
+
+<div class="avatar-hex glass">
+<i class="fa-solid fa-terminal"></i>
+</div>
+
+</div>
+
+<div class="about-body">
+
+<p class="about-lead">
+
+I'm <strong>KAVINKUMAR M</strong>, a passionate backend development enthusiast who enjoys building innovative software solutions using modern technologies like Python, Django, Java, and Spring Boot.
+
+</p>
+
+<p>
+
+I am highly interested in developing new products using emerging technologies. My goal is to design and build innovative solutions that solve real-world problems and improve productivity through technology.
+
+</p>
+
+<p>
+
+I enjoy exploring backend development, databases, and system architecture while continuously improving my programming and problem-solving skills. I believe in simplicity, productivity, and continuous growth in both technology and personal development.
+
+</p>
+
+<div class="about-tags">
+
+<span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+<span class="tag"><i class="fa-brands fa-java"></i> Java</span>
+<span class="tag"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+<span class="tag"><i class="fa-solid fa-database"></i> SQL</span>
+<span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+
+<section id="skills" class="section skills-section">
+
+<div class="section-header">
+<span class="sec-tag">// 02</span>
+<h2 class="sec-title">Tech Stack</h2>
+</div>
+
+<div class="skills-grid">
+
+<div class="skill-card glass">
+<div class="sk-top">
+<span class="sk-name">Core Java</span>
+<span class="sk-pct">80%</span>
+</div>
+</div>
+
+<div class="skill-card glass">
+<div class="sk-top">
+<span class="sk-name">Python</span>
+<span class="sk-pct">85%</span>
+</div>
+</div>
+
+<div class="skill-card glass">
+<div class="sk-top">
+<span class="sk-name">SQL</span>
+<span class="sk-pct">80%</span>
+</div>
+</div>
+
+<div class="skill-card glass">
+<div class="sk-top">
+<span class="sk-name">Spring Boot</span>
+<span class="sk-pct">50%</span>
+</div>
+</div>
+
+<div class="skill-card glass">
+<div class="sk-top">
+<span class="sk-name">HTML</span>
+<span class="sk-pct">50%</span>
+</div>
+</div>
+
+<div class="skill-card glass">
+<div class="sk-top">
+<span class="sk-name">CSS</span>
+<span class="sk-pct">50%</span>
+</div>
+</div>
+
+</div>
+</section>
+
+
+
+<section id="projects" class="section projects-section">
+
+<div class="section-header">
+<span class="sec-tag">// 03</span>
+<h2 class="sec-title">Projects</h2>
+</div>
+
+<div class="projects-grid">
+
+
+<article class="proj-card glass">
+
+<h3 class="proj-title">AI Based Attendance System</h3>
+
+<p class="proj-desc">
+
+An intelligent classroom attendance system using face recognition technology.  
+The system detects students automatically and records attendance in real time using Python, OpenCV, and a backend database.
+
+</p>
+
+</article>
+
+
+
+<article class="proj-card glass">
+
+<h3 class="proj-title">Smart Irrigation System</h3>
+
+<p class="proj-desc">
+
+An automated irrigation solution that monitors soil moisture levels and controls water supply accordingly.  
+This system helps farmers optimize water usage and improve crop productivity.
+
+</p>
+
+</article>
+
+
+
+<article class="proj-card glass">
+
+<h3 class="proj-title">E-commerce Website</h3>
+
+<p class="proj-desc">
+
+A complete online shopping platform that includes product listings, cart management, and order processing with backend support.
+
+</p>
+
+</article>
+
+</div>
+</section>
+
+
+
+<section id="contact" class="section contact-section">
+
+<div class="section-header">
+<span class="sec-tag">// 04</span>
+<h2 class="sec-title">Get In Touch</h2>
+</div>
+
+<div class="contact-grid">
+
+<a href="mailto:murugesankavin8@gmail.com" class="contact-card glass">
+<div class="cc-icon">
+<i class="fa-solid fa-envelope"></i>
+</div>
+<div class="cc-text">
+<span class="cc-label">Email</span>
+<span class="cc-val">murugesankavin8@gmail.com</span>
+</div>
+</a>
+
+
+<a href="https://github.com/KAVINKUMARMURUGESAN" class="contact-card glass">
+<div class="cc-icon">
+<i class="fa-brands fa-github"></i>
+</div>
+<div class="cc-text">
+<span class="cc-label">GitHub</span>
+<span class="cc-val">github.com/KAVINKUMARMURUGESAN</span>
+</div>
+</a>
+
+
+<a href="https://www.linkedin.com/in/kavinkumar-m-b23440354/" class="contact-card glass">
+<div class="cc-icon">
+<i class="fa-brands fa-linkedin"></i>
+</div>
+<div class="cc-text">
+<span class="cc-label">LinkedIn</span>
+<span class="cc-val">kavinkumar-m</span>
+</div>
+</a>
+
+</div>
+</section>
+
+</main>
+
+
+
+<footer class="site-footer">
+
+<span class="bracket">[</span>KAVINKUMAR<span class="bracket">]</span>
+
+· Built with passion for  
+<strong>Simplicity · Productivity · Growth</strong>
+
+</footer>
+
+</body>
+</html>
